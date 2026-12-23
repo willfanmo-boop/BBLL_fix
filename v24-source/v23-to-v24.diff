@@ -1,0 +1,15 @@
+--- /private/tmp/claude-501/-Users-fanmo-Desktop-BBLL/fdc8bd59-ab86-40b5-b299-ca9fb9c8c75a/scratchpad/v23/smali/com/xx/blbl/ui/MainActivity.smali	2026-12-23 09:02:45
++++ /private/tmp/claude-501/-Users-fanmo-Desktop-BBLL/fdc8bd59-ab86-40b5-b299-ca9fb9c8c75a/scratchpad/v24/smali/com/xx/blbl/ui/MainActivity.smali	2026-12-23 09:07:26
+@@ -3180,6 +3180,8 @@
+     .line 578
+     :cond_1b
+     :goto_b
++    invoke-static {p0}, Lcom/xx/blbl/network/Patch24;->fixTabs(Lcom/xx/blbl/ui/MainActivity;)V
++
+     invoke-virtual {p0}, Lcom/xx/blbl/ui/MainActivity;->k()Landroidx/fragment/app/Q;
+ 
+     .line 579
+10c10
+<   versionCode: 128
+---
+>   versionCode: 129
