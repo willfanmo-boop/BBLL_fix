@@ -27,6 +27,7 @@
 - **弹幕随心调**：开关、字体大小、速度、透明度、占屏比例、顶部/底部弹幕、会员彩色弹幕都可以单独设置；「智能屏蔽等级」可以过滤低质量弹幕。
 - **画面干净**：看视频时屏幕上只有画面和弹幕。按确认键呼出控制栏时才显示进度和当前时间（24 小时制）。
 - **播放控制**：画质、倍速、字幕、音轨、画面缩放随时切换；支持上一集 / 下一集、自动连播，再次打开会从上次看到的位置继续。
+- **多分P合集**：合集里每个视频的所有分P都能在选集里看到，上一集 / 下一集和自动连播会先按分P走完，再进入合集的下一个视频。
 
 ![控制栏](screenshots/player-controls.jpg)
 
@@ -65,7 +66,7 @@
 
 ### 第一步：下载安装包
 
-打开本仓库的 [Releases 页面](https://github.com/willfanmo-boop/BBLL_fix/releases/latest)，下载最新的 `BBLL-1.5.2-v24.apk`。
+打开本仓库的 [Releases 页面](https://github.com/willfanmo-boop/BBLL_fix/releases/latest)，下载最新的 `BBLL-1.5.2-v25.apk`。
 
 ### 第二步：装到电视上
 
@@ -85,7 +86,7 @@
 
    ```bash
    adb connect 192.168.1.100:5555
-   adb install -r BBLL-1.5.2-v24.apk
+   adb install -r BBLL-1.5.2-v25.apk
    ```
 
 4. 第一次连接时电视上会弹窗询问是否允许调试，选「允许」。

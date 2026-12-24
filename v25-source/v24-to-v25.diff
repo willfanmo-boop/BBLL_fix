@@ -1,0 +1,81 @@
+--- v24/smali/o5.1/e.smali	2026-12-24 18:23:36
++++ v25/smali/o5.1/e.smali	2026-12-24 18:34:03
+@@ -4856,7 +4856,9 @@
+ 
+     .line 28
+     .line 29
+-    iget-object v1, p0, Lo5/e;->d:Lcom/xx/blbl/model/series/UgcSeriesModel;
++    invoke-static {p0}, Lcom/xx/blbl/network/Patch25;->next(Lo5/e;)Lcom/xx/blbl/model/series/UgcSeriesModel;
++
++    move-result-object v1
+ 
+     .line 30
+     .line 31
+@@ -5460,7 +5462,7 @@
+     .line 334
+     .line 335
+     :goto_3
+-    invoke-virtual {p0}, Lo5/e;->g()V
++    invoke-virtual {p0}, Lo5/e;->k()V
+ 
+     .line 336
+     .line 337
+--- v24/smali/com/xx/blbl/ui/fragment/s.smali	2026-12-24 18:23:35
++++ v25/smali/com/xx/blbl/ui/fragment/s.smali	2026-12-24 18:34:03
+@@ -898,7 +898,9 @@
+ 
+     .line 9
+     .line 10
+-    iget-object v1, v0, Lo5/e;->d:Lcom/xx/blbl/model/series/UgcSeriesModel;
++    invoke-static {v0}, Lcom/xx/blbl/network/Patch25;->prev(Lo5/e;)Lcom/xx/blbl/model/series/UgcSeriesModel;
++
++    move-result-object v1
+ 
+     .line 11
+     .line 12
+@@ -1513,7 +1515,7 @@
+     .line 320
+     .line 321
+     :goto_3
+-    invoke-virtual {v0}, Lo5/e;->g()V
++    invoke-virtual {v0}, Lo5/e;->k()V
+ 
+     .line 322
+     .line 323
+--- v24/smali/A4/c.smali	2026-12-24 18:23:32
++++ v25/smali/A4/c.smali	2026-12-24 18:34:03
+@@ -1132,7 +1132,9 @@
+ 
+     .line 380
+     .line 381
+-    iget-object v9, v4, Lo5/e;->d:Lcom/xx/blbl/model/series/UgcSeriesModel;
++    invoke-static {v4}, Lcom/xx/blbl/network/Patch25;->next(Lo5/e;)Lcom/xx/blbl/model/series/UgcSeriesModel;
++
++    move-result-object v9
+ 
+     .line 382
+     .line 383
+--- v24/smali/com/xx/blbl/ui/fragment/u.smali	2026-12-24 18:23:35
++++ v25/smali/com/xx/blbl/ui/fragment/u.smali	2026-12-24 18:34:03
+@@ -1061,7 +1061,9 @@
+ 
+     .line 12
+     .line 13
+-    iget-object v2, v1, Lo5/e;->d:Lcom/xx/blbl/model/series/UgcSeriesModel;
++    invoke-static {v1}, Lcom/xx/blbl/network/Patch25;->dialog(Lo5/e;)Lcom/xx/blbl/model/series/UgcSeriesModel;
++
++    move-result-object v2
+ 
+     .line 14
+     .line 15
+--- v24/apktool.yml	2026-12-24 18:23:36
++++ v25/apktool.yml	2026-12-24 18:34:10
+@@ -7,7 +7,7 @@
+   minSdkVersion: 21
+   targetSdkVersion: 35
+ versionInfo:
+-  versionCode: 129
++  versionCode: 130
+   versionName: 1.5.2
+ resourcesInfo:
+   packageId: 127
